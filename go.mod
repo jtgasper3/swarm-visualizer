@@ -3,7 +3,7 @@ module github.com/jtgasper3/swarm-visualizer
 go 1.27.5
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/moby/moby/api v1.57.0
 	github.com/moby/moby/client v0.6.2
